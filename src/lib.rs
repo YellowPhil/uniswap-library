@@ -1,4 +1,3 @@
-use alloy::primitives::Address;
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
